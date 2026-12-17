@@ -1,203 +1,800 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Datenschutzerklärung für SnakePro Premium und SnakePro Free." />
-  <title>Datenschutzerklärung – SnakePro</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+        content="Datenschutzerklärung für SnakePro Premium und
+        SnakePro Free von OuazzaniApps.">
+
+  <meta name="theme-color" content="#15334b">
+
+  <title>Datenschutzerklärung – SnakePro | OuazzaniApps</title>
 
   <style>
+
     :root {
-      --bg: #050505;
-      --card: #171717;
-      --text: #f5f5f5;
-      --muted: #cfcfcf;
-      --accent: #19f0c1;
-      --border: rgba(255,255,255,0.06);
+      --navy: #15334b;
+      --teal: #007f86;
+      --light: #f3f7f8;
+      --white: #ffffff;
+      --text: #263746;
+      --muted: #62717e;
+      --border: #dce5e8;
     }
 
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
 
     body {
       margin: 0;
       font-family: Arial, Helvetica, sans-serif;
-      background: var(--bg);
+      background: var(--light);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.7;
+      overflow-wrap: anywhere;
     }
 
-    .wrap {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 40px 20px 60px;
-    }
-
-    .header {
+    header {
+      background: var(--white);
+      border-bottom: 3px solid var(--teal);
+      padding: 25px 20px;
       text-align: center;
-      padding: 20px 0 30px;
     }
 
-    .brand {
-      font-size: 2.2rem;
-      font-weight: 700;
-      margin-bottom: 8px;
+    .logo {
+      font-size: 32px;
+      font-weight: bold;
+      color: var(--navy);
+      letter-spacing: -1px;
     }
 
-    .subtitle { color: var(--muted); }
+    .logo span {
+      color: var(--teal);
+    }
+
+    .logo-subtitle {
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      color: var(--muted);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #10283c, #20546a);
+      color: white;
+      text-align: center;
+      padding: 45px 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(26px, 5vw, 38px);
+      margin: 10px 0;
+    }
+
+    .hero p {
+      color: #dce9ef;
+      margin-bottom: 0;
+    }
+
+    .app-icon {
+      font-size: 45px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 30px 20px 50px;
+    }
 
     .card {
-      background: var(--card);
+      background: var(--white);
       border: 1px solid var(--border);
-      border-radius: 22px;
-      padding: 32px 28px;
-      margin-top: 24px;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
-    }
-
-    h1 {
-      margin-top: 0;
-      margin-bottom: 20px;
-      text-align: center;
-      font-size: 2rem;
+      border-radius: 10px;
+      padding: 28px;
+      margin-top: 20px;
+      box-shadow: 0 4px 15px rgba(21, 51, 75, 0.05);
     }
 
     h2 {
-      margin-top: 28px;
-      margin-bottom: 10px;
-      font-size: 1.2rem;
+      color: var(--navy);
+      font-size: 22px;
+      margin-top: 0;
     }
 
     h3 {
-      margin-top: 20px;
-      margin-bottom: 8px;
-      font-size: 1rem;
-      color: var(--text);
+      color: var(--navy);
+      font-size: 18px;
+      margin-top: 25px;
     }
-
-    p, li { color: var(--muted); }
-    ul { padding-left: 20px; }
 
     a {
-      color: var(--accent);
+      color: var(--teal);
       text-decoration: none;
-      font-weight: 600;
     }
 
-    a:hover { text-decoration: underline; }
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #e2f2f1;
+      color: #006970;
+      font-size: 13px;
+      font-weight: bold;
+      padding: 5px 13px;
+      border-radius: 20px;
+      margin: 4px;
+    }
+
+    .notice {
+      border-left: 4px solid var(--teal);
+      background: #eaf4f5;
+      padding: 18px;
+      margin-top: 20px;
+      border-radius: 0 8px 8px 0;
+    }
+
+    footer {
+      background: #0c2233;
+      color: #b6c5cf;
+      text-align: center;
+      padding: 35px 20px;
+      font-size: 14px;
+    }
+
+    footer a {
+      color: #8ce2df;
+    }
 
     .footer-links {
-      margin-top: 30px;
       display: flex;
-      gap: 20px;
-      flex-wrap: wrap;
       justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+      margin-bottom: 20px;
     }
 
-    @media (max-width: 600px) {
-      .card { padding: 24px 18px; }
+    @media (max-width: 650px) {
+
+      .card {
+        padding: 20px;
+      }
+
+      .hero {
+        padding: 35px 15px;
+      }
+
+      .footer-links {
+        gap: 15px;
+      }
+
     }
+
   </style>
 </head>
 
 <body>
-  <main class="wrap">
-    <header class="header">
-      <div class="brand">SnakePro</div>
-      <div class="subtitle">Datenschutzerklärung</div>
-    </header>
 
-    <article class="card">
-      <h1>Datenschutzerklärung</h1>
+  <header>
+
+    <div class="logo">
+      Ouazzani<span>Apps</span>
+    </div>
+
+    <div class="logo-subtitle">
+      SOFTWARE &amp; APP-ENTWICKLUNG
+    </div>
+
+  </header>
+
+  <div class="hero">
+
+    <div class="app-icon">🐍</div>
+
+    <h1>Datenschutzerklärung</h1>
+
+    <p>SnakePro Premium &amp; SnakePro Free</p>
+
+  </div>
+
+  <main class="container">
+
+    <section class="card">
+
+      <h2>1. Allgemeine Informationen</h2>
 
       <p>
-        Diese Erklärung gilt für <strong>SnakePro (Premium)</strong> und
-        <strong>SnakePro Free</strong>. Die Premium-Version enthält keine Werbung.
-        Die Free-Version verwendet Werbung von Google AdMob; die zusätzlichen
-        Verarbeitungsvorgänge dafür sind unten beschrieben.
+        Diese Datenschutzerklärung gilt für die Android-Spiele
+        SnakePro Premium und SnakePro Free von OuazzaniApps.
       </p>
 
-      <h2>Verantwortlicher und Kontakt</h2>
       <p>
-        Verantwortlich: <strong>Michael Ouazzani-Chahdi (ouazzaniapps)</strong>.
-        Datenschutzanfragen kannst du an
-        <a href="mailto:ouazzaniapps@gmail.com">ouazzaniapps@gmail.com</a> richten.
+        Beide Versionen speichern Spieldaten lokal auf dem
+        verwendeten Gerät. Die Premium-Version ist werbefrei.
+        Die Free-Version verwendet Google AdMob zur
+        Finanzierung durch Werbung.
       </p>
 
-      <h2>Spieldaten in beiden Versionen</h2>
+      <div>
+        <span class="badge">Premium – werbefrei</span>
+        <span class="badge">Free – mit Werbung</span>
+        <span class="badge">Lokale Bestenliste</span>
+        <span class="badge">Kein Benutzerkonto</span>
+      </div>
+
+    </section>
+
+    <section class="card">
+
+      <h2>2. Verantwortlicher und Kontakt</h2>
+
       <p>
-        SnakePro speichert den zuletzt verwendeten Spielernamen und bis zu 50
-        Highscore-Einträge im privaten App-Speicher des Geräts. Ein Highscore
-        enthält den Spielernamen, die Punktzahl, die Spieldauer, den Spielmodus
-        und den Erstellungszeitpunkt. Der Name wird verwendet, um den Spieler
-        und die Ergebnisse in der Bestenliste anzuzeigen.
+        OuazzaniApps – Software &amp; App-Entwicklung<br>
+        Michael Ouazzani-Chahdi<br>
+        Altvaterstraße 23<br>
+        85080 Gaimersheim<br>
+        Deutschland
       </p>
 
-      <h3>Speicherdauer und Löschen</h3>
       <p>
-        Die Daten bleiben gespeichert, bis sie durch neue Einträge ersetzt oder
-        von dir gelöscht werden. Du kannst die App-Daten in den Android-Einstellungen
-        unter „Apps“ &gt; „SnakePro“ &gt; „Speicher“ löschen. Eine Deinstallation
-        entfernt die lokalen App-Daten ebenfalls.
+        E-Mail:
+        <a href="mailto:ouazzaniapps@gmail.com">
+          ouazzaniapps@gmail.com
+        </a>
+        <br>
+
+        Telefon:
+        <a href="tel:+491799095175">
+          +49 179 9095175
+        </a>
       </p>
 
-      <h3>Android-Backup und Gerätewechsel</h3>
+    </section>
+
+    <section class="card">
+
+      <h2>3. Lokale Spieldaten in beiden Versionen</h2>
+
       <p>
-        Android-Backups und Geräteübertragungen können App-Daten abhängig von
-        deinen Systemeinstellungen sichern oder übertragen. Die Sicherung und
-        Wiederherstellung werden von Android und dem verwendeten Sicherungsdienst
-        gesteuert. Bereits gesicherte Daten können nach dem Löschen oder einer
-        Neuinstallation wiederhergestellt werden. Für Sicherungen gelten auch
-        die Datenschutzinformationen und Einstellungen des jeweiligen Anbieters.
+        SnakePro speichert den zuletzt verwendeten
+        Spielernamen und bis zu 50 Highscore-Einträge
+        im privaten App-Speicher des Geräts.
       </p>
 
-      <h2>SnakePro (Premium)</h2>
       <p>
-        Die geprüfte Premium-Version enthält keine Werbung und keine Analyse-
-        oder Werbe-SDKs. SnakePro überträgt die oben beschriebenen Spieldaten
-        nicht an einen Server des Entwicklers. Eine mögliche Android-Sicherung
-        richtet sich nach den Systemeinstellungen und ist davon getrennt.
+        Ein Highscore-Eintrag kann folgende
+        Informationen enthalten:
       </p>
 
-      <h2>SnakePro Free (werbefinanziert)</h2>
-      <h3>Google AdMob</h3>
+      <ul>
+        <li>Selbst gewählter Spielername</li>
+        <li>Punktzahl</li>
+        <li>Spieldauer</li>
+        <li>Spielmodus</li>
+        <li>Erstellungszeitpunkt</li>
+      </ul>
+
       <p>
-        SnakePro Free verwendet Google AdMob (Google LLC), um Werbung anzuzeigen.
-        Im Zusammenhang mit der Werbung kann Google beispielsweise Geräteinformationen,
-        die Werbe-ID, die IP-Adresse und Interaktionen mit Anzeigen verarbeiten.
-        Diese Verarbeitung dient der Auslieferung und gegebenenfalls der
-        Personalisierung beziehungsweise Messung von Werbung.
+        Diese Daten dienen der Anzeige und Verwaltung
+        der lokalen Bestenliste sowie der Bereitstellung
+        der gewünschten Spielfunktionen.
       </p>
+
       <p>
-        Nutzende im Europäischen Wirtschaftsraum werden nach den Angaben für
-        SnakePro Free um Einwilligung gebeten. Ohne Einwilligung werden dort
-        nicht personalisierte Anzeigen gezeigt. Die konkrete Verarbeitung hängt
-        auch von der Auswahl in der Free-Version und den Geräteeinstellungen ab.
+        Soweit hierbei personenbezogene Daten
+        verarbeitet werden, erfolgt dies auf Grundlage
+        von Art. 6 Abs. 1 lit. b DSGVO.
       </p>
+
       <p>
-        Dabei kann Google Daten nach eigenen Datenschutzbestimmungen verarbeiten
-        und gegebenenfalls in andere Länder übertragen. Weitere Informationen:
-        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+        Die lokal gespeicherten Bestenlisten werden
+        nicht an eigene Server von OuazzaniApps
+        übertragen.
+      </p>
+
+      <p>
+        OuazzaniApps hat keinen Zugriff auf die
+        lokal gespeicherten Highscores und Spielernamen.
+      </p>
+
+      <div class="notice">
+        Du kannst einen frei gewählten Spielernamen
+        oder ein Pseudonym verwenden. Die Angabe
+        deines tatsächlichen Namens ist nicht erforderlich.
+      </div>
+
+    </section>
+
+    <section class="card">
+
+      <h2>4. Speicherdauer und Löschung</h2>
+
+      <p>
+        Die lokal gespeicherten Daten bleiben erhalten,
+        bis sie durch neue Einträge ersetzt oder
+        von dir gelöscht werden.
+      </p>
+
+      <p>
+        Die App-Daten können über die Android-Einstellungen
+        gelöscht werden:
+      </p>
+
+      <ol>
+        <li>Android-Einstellungen öffnen.</li>
+        <li>Den Bereich „Apps“ auswählen.</li>
+        <li>SnakePro oder SnakePro Free auswählen.</li>
+        <li>„Speicher“ oder „Speicher und Cache“ öffnen.</li>
+        <li>„Speicherinhalt löschen“ oder „Daten löschen“ auswählen.</li>
+      </ol>
+
+      <p>
+        Die Bezeichnungen können je nach Gerät
+        und Android-Version abweichen.
+      </p>
+
+      <p>
+        Beim Löschen der App-Daten gehen lokal
+        gespeicherte Highscores und Spielernamen verloren.
+      </p>
+
+      <p>
+        Bei der Deinstallation werden die lokalen
+        App-Daten grundsätzlich vom Gerät entfernt.
+        Eventuell vorhandene Systemsicherungen
+        werden separat verwaltet.
+      </p>
+
+    </section>
+
+    <section class="card">
+
+      <h2>5. Android-Backup und Gerätewechsel</h2>
+
+      <p>
+        Abhängig von den Einstellungen der App und
+        des Android-Geräts können Android-Systemfunktionen
+        App-Daten sichern, wiederherstellen oder bei
+        einem Gerätewechsel übertragen.
+      </p>
+
+      <p>
+        Bereits gesicherte Daten können unter Umständen
+        nach einer Neuinstallation oder einem Gerätewechsel
+        wiederhergestellt werden.
+      </p>
+
+      <p>
+        Die Sicherung und Wiederherstellung werden
+        durch Android und den jeweiligen Sicherungsdienst
+        gesteuert.
+      </p>
+
+      <p>
+        OuazzaniApps betreibt keine eigenen
+        Sicherungsserver und hat keinen Zugriff
+        auf diese Systemsicherungen.
+      </p>
+
+    </section>
+
+    <section class="card">
+
+      <h2>6. SnakePro Premium</h2>
+
+      <span class="badge">Werbefrei</span>
+      <span class="badge">Kein Tracking</span>
+      <span class="badge">Offline spielbar</span>
+
+      <p>
+        SnakePro Premium enthält keine Werbung,
+        keine Werbe-SDKs und keine Analyse- oder
+        Trackingdienste.
+      </p>
+
+      <p>
+        Die App überträgt keine Spieldaten an
+        OuazzaniApps und benötigt kein
+        Online-Benutzerkonto.
+      </p>
+
+      <p>
+        Eine mögliche Android-Systemsicherung
+        richtet sich nach den Einstellungen des
+        Geräts und ist hiervon getrennt.
+      </p>
+
+      <p>
+        Der Erwerb der kostenpflichtigen Premium-Version
+        erfolgt über Google Play. Die Zahlungsabwicklung
+        erfolgt durch Google beziehungsweise die
+        beteiligten Zahlungsdienstleister.
+      </p>
+
+    </section>
+
+    <section class="card">
+
+      <h2>7. SnakePro Free – Google AdMob</h2>
+
+      <span class="badge">Kostenlos</span>
+      <span class="badge">Werbefinanziert</span>
+
+      <h3>7.1 Anbieter und Zweck</h3>
+
+      <p>
+        SnakePro Free verwendet Google AdMob,
+        einen Werbedienst von Google, zur Anzeige
+        von Werbung innerhalb der App.
+      </p>
+
+      <p>
+        Für Nutzer im Europäischen Wirtschaftsraum
+        ist Google Ireland Limited,
+        Gordon House, Barrow Street,
+        Dublin 4, Irland, ein maßgeblicher
+        Ansprechpartner für Google-Dienste.
+      </p>
+
+      <p>
+        Die Werbung dient der Finanzierung und
+        Bereitstellung der kostenlosen App-Version.
+      </p>
+
+      <h3>7.2 Verarbeitete Daten</h3>
+
+      <p>
+        Im Zusammenhang mit der Werbeauslieferung
+        können abhängig von der Einwilligung,
+        der SDK-Konfiguration und den Geräteeinstellungen
+        insbesondere folgende Informationen
+        verarbeitet werden:
+      </p>
+
+      <ul>
+        <li>IP-Adresse</li>
+        <li>Werbe-ID und andere Gerätekennungen</li>
+        <li>Geräte- und Betriebssysteminformationen</li>
+        <li>App- und SDK-Informationen</li>
+        <li>Interaktionen mit Werbeanzeigen</li>
+        <li>Diagnose- und Leistungsinformationen</li>
+        <li>Ungefährer Standort, beispielsweise anhand der IP-Adresse</li>
+      </ul>
+
+      <p>
+        Die Verarbeitung kann der Werbeauslieferung,
+        Werbemessung, Personalisierung, technischen
+        Fehlerbehebung und Betrugsprävention dienen.
+      </p>
+
+      <h3>7.3 Einwilligung und Rechtsgrundlagen</h3>
+
+      <p>
+        Soweit gesetzlich erforderlich, wird vor
+        einer einwilligungspflichtigen Verarbeitung
+        eine Einwilligung über die in der App
+        integrierte Einwilligungsverwaltung eingeholt.
+      </p>
+
+      <p>
+        Die einwilligungsbasierte Verarbeitung
+        personenbezogener Daten erfolgt auf Grundlage
+        von Art. 6 Abs. 1 lit. a DSGVO.
+      </p>
+
+      <p>
+        Soweit eine Einwilligung für das Speichern
+        von Informationen auf dem Endgerät oder
+        den Zugriff auf solche Informationen
+        erforderlich ist, erfolgt dies in Deutschland
+        auf Grundlage von § 25 Abs. 1 TDDDG.
+      </p>
+
+      <p>
+        Auch nicht personalisierte Werbung kann
+        eine Einwilligung erfordern. Ohne die
+        erforderliche Einwilligung darf keine
+        entsprechende einwilligungspflichtige
+        Verarbeitung stattfinden.
+      </p>
+
+      <p>
+        Eine gegebenenfalls zulässige Verarbeitung
+        ohne Einwilligung richtet sich nach den
+        gesetzlichen Voraussetzungen und den
+        tatsächlich eingesetzten Werbefunktionen.
+      </p>
+
+      <h3>7.4 Änderung und Widerruf der Einwilligung</h3>
+
+      <p>
+        Eine erteilte Einwilligung kann jederzeit
+        mit Wirkung für die Zukunft über die
+        verfügbaren Datenschutz- und
+        Einwilligungseinstellungen innerhalb
+        von SnakePro Free geändert oder widerrufen werden.
+      </p>
+
+      <p>
+        Die Rechtmäßigkeit der Verarbeitung bis
+        zum Zeitpunkt des Widerrufs bleibt unberührt.
+      </p>
+
+      <h3>7.5 Empfänger und internationale Datenübermittlung</h3>
+
+      <p>
+        Im Rahmen der Werbeauslieferung können Daten
+        durch Google und gegebenenfalls beteiligte
+        Werbepartner verarbeitet werden.
+      </p>
+
+      <p>
+        Eine Verarbeitung außerhalb des Europäischen
+        Wirtschaftsraums, insbesondere in den USA,
+        kann dabei stattfinden.
+      </p>
+
+      <p>
+        Informationen zu den von Google eingesetzten
+        Übermittlungsmechanismen, Datenschutzgarantien
+        und Empfängern findest du in den nachfolgend
+        verlinkten Datenschutzinformationen.
+      </p>
+
+      <h3>7.6 Speicherdauer</h3>
+
+      <p>
+        Die Speicherdauer der durch Google
+        verarbeiteten Werbedaten richtet sich nach
+        der jeweiligen Datenkategorie, dem
+        Verarbeitungszweck und den
+        Aufbewahrungsregelungen von Google.
+      </p>
+
+      <h3>7.7 Weitere Datenschutzinformationen</h3>
+
+      <p>
+        <a href="https://policies.google.com/privacy?hl=de"
+           target="_blank"
+           rel="noopener noreferrer">
+          Datenschutzerklärung von Google
+        </a>
+      </p>
+
+      <p>
+        <a href="https://policies.google.com/technologies/partner-sites?hl=de"
+           target="_blank"
+           rel="noopener noreferrer">
+          Datennutzung durch Google bei Partner-Apps
+        </a>
+      </p>
+
+      <p>
+        <a href="https://policies.google.com/technologies/ads?hl=de"
+           target="_blank"
+           rel="noopener noreferrer">
+          Informationen zu Google-Werbung
+        </a>
+      </p>
+
+      <p>
+        <a href="https://policies.google.com/privacy/frameworks?hl=de"
+           target="_blank"
+           rel="noopener noreferrer">
+          Internationale Datenübermittlungen
+        </a>
+      </p>
+
+    </section>
+
+    <section class="card">
+
+      <h2>8. Google Play und Android</h2>
+
+      <p>
+        Bei der Nutzung von Google Play und
+        Android-Systemdiensten können durch Google
+        personenbezogene Daten in eigener Verantwortung
+        verarbeitet werden.
+      </p>
+
+      <p>
+        Dies kann beispielsweise beim Herunterladen,
+        Installieren, Kaufen, Aktualisieren oder
+        Sichern der Apps erfolgen.
+      </p>
+
+      <p>
+        Weitere Informationen findest du in der
+        <a href="https://policies.google.com/privacy?hl=de"
+           target="_blank"
+           rel="noopener noreferrer">
           Datenschutzerklärung von Google
         </a>.
       </p>
 
-      <h2>Deine Rechte</h2>
+    </section>
+
+    <section class="card">
+
+      <h2>9. Kontaktaufnahme</h2>
+
       <p>
-        Du kannst dich mit Fragen zu deinen Datenschutzrechten an
-        <a href="mailto:ouazzaniapps@gmail.com">ouazzaniapps@gmail.com</a> wenden.
-        Lokal gespeicherte Spieldaten kannst du außerdem wie oben beschrieben
-        über die Android-Einstellungen löschen. Eine in SnakePro Free erteilte
-        Einwilligung kannst du über die dort verfügbaren Datenschutz- und
-        Einwilligungseinstellungen widerrufen oder ändern.
+        Wenn du OuazzaniApps per E-Mail oder
+        telefonisch kontaktierst, werden die
+        mitgeteilten personenbezogenen Daten zur
+        Bearbeitung deiner Anfrage verarbeitet.
       </p>
 
-      <p><strong>Stand:</strong> 30. Oktober 2026</p>
+      <p>
+        Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO,
+        sofern die Anfrage der Vertragsanbahnung oder
+        Vertragsdurchführung dient.
+      </p>
 
-      <nav class="footer-links" aria-label="Weitere Informationen">
-        <a href="https://mikeoiscool.github.io/">Startseite</a>
-        <a href="https://mikeoiscool.github.io/impressum.html">Impressum</a>
-      </nav>
-    </article>
+      <p>
+        Andernfalls erfolgt die Verarbeitung auf
+        Grundlage von Art. 6 Abs. 1 lit. f DSGVO.
+        Das berechtigte Interesse besteht in der
+        Bearbeitung von Anfragen und der
+        Unterstützung der Nutzer.
+      </p>
+
+      <p>
+        Die Daten werden gelöscht, sobald sie
+        für den jeweiligen Zweck nicht mehr
+        erforderlich sind und keine gesetzlichen
+        Aufbewahrungspflichten oder sonstigen
+        rechtlichen Gründe entgegenstehen.
+      </p>
+
+    </section>
+
+    <section class="card">
+
+      <h2>10. Deine Datenschutzrechte</h2>
+
+      <p>
+        Nach der Datenschutz-Grundverordnung (DSGVO)
+        bestehen im Rahmen der gesetzlichen
+        Voraussetzungen insbesondere folgende Rechte:
+      </p>
+
+      <ul>
+        <li>Recht auf Auskunft (Art. 15 DSGVO)</li>
+        <li>Recht auf Berichtigung (Art. 16 DSGVO)</li>
+        <li>Recht auf Löschung (Art. 17 DSGVO)</li>
+        <li>Recht auf Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>
+        <li>Recht auf Datenübertragbarkeit (Art. 20 DSGVO)</li>
+        <li>Widerspruchsrecht (Art. 21 DSGVO)</li>
+        <li>Widerruf einer Einwilligung (Art. 7 Abs. 3 DSGVO)</li>
+        <li>Beschwerderecht bei einer Aufsichtsbehörde (Art. 77 DSGVO)</li>
+      </ul>
+
+      <p>
+        Zur Ausübung deiner Rechte kannst du dich
+        über die angegebenen Kontaktdaten an
+        OuazzaniApps wenden.
+      </p>
+
+      <p>
+        Lokal gespeicherte Spieldaten können
+        direkt über die Android-Einstellungen
+        gelöscht werden.
+      </p>
+
+      <p>
+        Da OuazzaniApps keinen Zugriff auf die
+        lokal gespeicherten Highscores besitzt,
+        ist eine direkte Einsichtnahme,
+        Wiederherstellung oder Löschung dieser
+        Daten durch OuazzaniApps nicht möglich.
+      </p>
+
+    </section>
+
+    <section class="card">
+
+      <h2>11. Datenschutzaufsichtsbehörde</h2>
+
+      <p>
+        Bayerisches Landesamt für Datenschutzaufsicht
+        (BayLDA)<br>
+        Promenade 18<br>
+        91522 Ansbach<br>
+        Deutschland
+      </p>
+
+      <p>
+        <a href="https://www.lda.bayern.de/"
+           target="_blank"
+           rel="noopener noreferrer">
+          Bayerisches Landesamt für Datenschutzaufsicht
+        </a>
+      </p>
+
+    </section>
+
+    <section class="card">
+
+      <h2>12. Datenschutz dieser Website</h2>
+
+      <p>
+        Informationen zur Verarbeitung personenbezogener
+        Daten beim Besuch dieser Website findest du
+        in der allgemeinen Datenschutzerklärung
+        von OuazzaniApps.
+      </p>
+
+      <p>
+        <a href="https://mikeoiscool.github.io/datenschutz.html">
+          Allgemeine Datenschutzerklärung
+        </a>
+      </p>
+
+    </section>
+
+    <section class="card">
+
+      <h2>13. Änderungen dieser Datenschutzerklärung</h2>
+
+      <p>
+        Diese Datenschutzerklärung wird angepasst,
+        wenn sich die Funktionen der Apps,
+        die eingesetzten Dienste, die Datenverarbeitung
+        oder die rechtlichen Anforderungen ändern.
+      </p>
+
+      <p>
+        Die jeweils aktuelle Fassung ist auf
+        dieser Seite verfügbar.
+      </p>
+
+      <p>
+        <strong>Stand: 17.12.2026</strong>
+      </p>
+
+    </section>
+
   </main>
+
+  <footer>
+
+    <div class="footer-links">
+
+      <a href="https://mikeoiscool.github.io/">
+        Startseite
+      </a>
+
+      <a href="https://mikeoiscool.github.io/impressum.html">
+        Impressum
+      </a>
+
+      <a href="https://mikeoiscool.github.io/datenschutz.html">
+        Datenschutz
+      </a>
+
+    </div>
+
+    <p>
+      © <span id="year">2026</span> OuazzaniApps –
+      Alle Rechte vorbehalten.
+    </p>
+
+    <p>
+      Entwickelt mit Leidenschaft in Gaimersheim.
+    </p>
+
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
 </body>
 </html>
